@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+   <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Manufacturing+Consent&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Sawarabi+Gothic&display=swap" rel="stylesheet">
+</head>
+<body>
+    <main>
+       
+
+        <div class="container">
+           <h1>Let's get started</h1>
+           <form id="sign_up">
+            <label for="sign">Password</label>
+            <input id="sign" type="password" placeholder="Password (8 characters)" required>
+             <label for="sign">Confirm Password</label>
+            <input id="sign1" type="password" placeholder="Password (8 characters)" required>
+            <button onclick="validatePassword()" id="btn1">Continue</button>
+           </form>
+         
+        </div>
+    </main>
+</body>
+</html>
+<script>
+
+    function validatePassword() {
+        const minLength = 8;
+        let sign = document.getElementById('sign')
+        let sign1 = document.getElementById('sign1')
+        if (sign.value.length < minLength) {
+            sign.style.border = '4px solid red'
+            
+        } else {
+            sign.style.border = '2px solid green'
+            
+        }
+         if (sign1.value.length < minLength) {
+            sign1.style.border = '4px solid red'
+           
+        } else {
+            sign1.style.border = '2px solid green'
+           
+        }
+        
+    }
+    // let btn1 = document.getElementById('btn1')
+    // btn1.addEventListener('click', function(e){
+    //     e.preventDefault()
+    //     alert('Account Created Successfully')
+        
+    // })
+    
+</script>
