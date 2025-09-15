@@ -53,15 +53,16 @@ main{
     padding: 10px;
 }
 #btn1{
-    width: 400px;
+    width: 200px;
+    margin: auto
     height: 40px;
-    background-color: #108a00;
+    background-color: blue;
     color: #fff;
     border: none;
     border-radius: 7px;
     cursor: pointer;
-    font-size: 16px;
-    font-weight: 600;
+    font-size: 18px;
+    font-weight: 400;
     position: absolute;
     top: 170px;
 }
